@@ -1,0 +1,16 @@
+{
+    "ml_ready_data_fpath": "/Users/wronk/Data/versa/meda/ml_ready_vortex_data.csv",
+    "prob_thresh": 0.9,
+    "epochs": 25,
+    "num_heads": 1,
+    "d_model": 32,
+    "dff": 32,
+    "dropout": 0.02,
+    "pooling": "avg",
+    "batch_size": 2048,
+    "learning_rate": 0.001,
+    "training_proportion": 0.8,
+    "window_length": 60,
+    "label_column": "gt_4xfwhm",
+    "verbose": 2
+}

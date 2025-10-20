@@ -1,0 +1,15 @@
+{
+    "ml_ready_data_fpath": "/Users/wronk/Data/versa/meda/ml_ready_vortex_data.csv",
+    "prob_thresh": 0.9,
+    "epochs": 25,
+    "rnn_type": "LSTM",
+    "rnn_size": 128,
+    "dropout": 0.05,
+    "recurrent_dropout": 0.2,
+    "output_activation": "sigmoid",
+    "batch_size": 4096,
+    "learning_rate": 0.003,
+    "training_proportion": 0.8,
+    "window_length": 60,
+    "verbose": 2
+}

@@ -1,0 +1,14 @@
+click
+colorlog
+joblib
+keras-nlp
+matplotlib
+numpy
+pandas
+plotly
+pytest
+scikit-learn
+seaborn
+statsmodels
+tensorflow
+tqdm
